@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Mawaqit</string>
+    <string name="nav_monthly">Monthly</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_settings">Settings</string>
+    <string name="enable_gps">Enable GPS Location</string>
+    <string name="refresh_gps">Refresh GPS</string>
+    <string name="enter_coordinates">Coordinates</string>
+    <string name="download_pdf">Download PDF</string>
+    <string name="share_monthly_schedule">Share monthly PDF</string>
+    <string name="prev_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="current_month">Jump to current month</string>
+    <string name="gps_permission_title">Locate Your Global Prayer Times</string>
+    <string name="gps_permission_body">Mawaqit uses your current GPS coordinates and local timezone to calculate accurate monthly Islamic prayer times anywhere in the world.</string>
+    <string name="gps_disabled_hint">Device Location Services are turned off. Enable Location or enter coordinates manually.</string>
+    <string name="hero_banner_desc">Twilight mosque horizon under a crescent moon</string>
+    <string name="qibla_compass_desc">Qibla direction indicator toward Makkah</string>
+    <string name="today_badge">Today</string>
+    <string name="friday_badge">Fri</string>
+    <string name="manual_coords_title">Custom Global Coordinates</string>
+    <string name="latitude_label">Latitude (-90 to +90)</string>
+    <string name="longitude_label">Longitude (-180 to +180)</string>
+    <string name="place_label">City / Label (Optional)</string>
+    <string name="timezone_label">Timezone</string>
+    <string name="apply_coordinates">Apply Coordinates</string>
+    <string name="use_live_gps">Use Live GPS</string>
+    <string name="cancel">Cancel</string>
+</resources>

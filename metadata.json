@@ -1,0 +1,6 @@
+{
+  "name": "Mawaqit",
+  "description": "Global Islamic monthly prayer times calculator using your GPS coordinates, astronomical solar equations, Hijri calendar, and customizable calculation methods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
